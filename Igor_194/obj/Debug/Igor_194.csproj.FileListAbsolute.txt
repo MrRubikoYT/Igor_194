@@ -1,0 +1,7 @@
+C:\Users\Kondr\Desktop\Visual Studio 2022\MDK\Igor_194\Igor_194\bin\Debug\Igor_194.exe.config
+C:\Users\Kondr\Desktop\Visual Studio 2022\MDK\Igor_194\Igor_194\bin\Debug\Igor_194.exe
+C:\Users\Kondr\Desktop\Visual Studio 2022\MDK\Igor_194\Igor_194\bin\Debug\Igor_194.pdb
+C:\Users\Kondr\Desktop\Visual Studio 2022\MDK\Igor_194\Igor_194\obj\Debug\Igor_194.csproj.AssemblyReference.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\MDK\Igor_194\Igor_194\obj\Debug\Igor_194.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\MDK\Igor_194\Igor_194\obj\Debug\Igor_194.exe
+C:\Users\Kondr\Desktop\Visual Studio 2022\MDK\Igor_194\Igor_194\obj\Debug\Igor_194.pdb
